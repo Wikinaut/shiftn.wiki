@@ -1,7 +1,7 @@
 
 Perspective Control and Line Segment Detection (LSD)
 
-started 07.03.2022
+The link collection was started on 07.03.2022.
 
 
 * https://blog.ekbana.com/skew-correction-using-corner-detectors-and-homography-fda345e42e65
